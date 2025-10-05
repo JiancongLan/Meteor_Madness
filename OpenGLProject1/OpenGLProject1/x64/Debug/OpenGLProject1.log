@@ -1,0 +1,19 @@
+﻿  Elements.cpp
+  continents.cpp
+  main.cpp
+C:\Users\lanji\OneDrive\Documents\OpenGLProject1\OpenGLProject1\camera.hpp(50,15): warning C4083: expected 'newline'; found identifier 'i'
+  (compiling source file 'main.cpp')
+  
+C:\Users\lanji\OneDrive\Documents\OpenGLProject1\OpenGLProject1\main.cpp(51,36): warning C4244: 'argument': conversion from 'int' to 'GLfloat', possible loss of data
+C:\Users\lanji\OneDrive\Documents\OpenGLProject1\OpenGLProject1\main.cpp(52,41): warning C4244: 'argument': conversion from 'int' to 'GLfloat', possible loss of data
+C:\Users\lanji\OneDrive\Documents\OpenGLProject1\OpenGLProject1\main.cpp(52,36): warning C4244: 'argument': conversion from 'int' to 'GLfloat', possible loss of data
+C:\Users\lanji\OneDrive\Documents\OpenGLProject1\OpenGLProject1\main.cpp(53,39): warning C4244: 'argument': conversion from 'int' to 'GLfloat', possible loss of data
+C:\Users\lanji\OneDrive\Documents\OpenGLProject1\OpenGLProject1\main.cpp(82,30): warning C4566: character represented by universal-character-name '\u2192' cannot be represented in the current code page (1252)
+C:\Users\lanji\OneDrive\Documents\OpenGLProject1\OpenGLProject1\main.cpp(84,30): warning C4566: character represented by universal-character-name '\u2192' cannot be represented in the current code page (1252)
+C:\Users\lanji\OneDrive\Documents\OpenGLProject1\OpenGLProject1\main.cpp(323,44): warning C4244: 'argument': conversion from 'int' to 'GLfloat', possible loss of data
+C:\Users\lanji\OneDrive\Documents\OpenGLProject1\OpenGLProject1\main.cpp(324,49): warning C4244: 'argument': conversion from 'int' to 'GLfloat', possible loss of data
+C:\Users\lanji\OneDrive\Documents\OpenGLProject1\OpenGLProject1\main.cpp(324,44): warning C4244: 'argument': conversion from 'int' to 'GLfloat', possible loss of data
+C:\Users\lanji\OneDrive\Documents\OpenGLProject1\OpenGLProject1\main.cpp(325,47): warning C4244: 'argument': conversion from 'int' to 'GLfloat', possible loss of data
+  textures.cpp
+  Generating Code...
+  OpenGLProject1.vcxproj -> C:\Users\lanji\OneDrive\Documents\OpenGLProject1\x64\Debug\OpenGLProject1.exe
